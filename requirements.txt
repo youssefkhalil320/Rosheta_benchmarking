@@ -1,0 +1,3 @@
+# Default installation supports deterministic offline evaluation.
+-r requirements-eval.txt
+
